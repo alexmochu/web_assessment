@@ -55,6 +55,33 @@
     padding: 2px;
 }
 
+.img-wrapper{
+    width: 7.5vw;
+    min-width: 80px;
+    height: 7.5vw;
+    min-height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .img-wrapper img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    display: block;
+    transition: transform 250ms cubic-bezier(.2,.8,.2,1), box-shadow 200ms;
+    will-change: transform;
+    border-radius: 50%;
+  }
+  
+  .img-wrapper:hover img{
+    transform: scale(1.15);
+  }
+
 @media (max-width:1050px){
     .explore-menu-text{
         max-width: 100%;
